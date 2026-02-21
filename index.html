@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ادعمني بالمشاهدة ❤️</title>
+
+<!-- Pop + Push Ads -->
+<script src="https://pl28700469.effectivegatecpm.com/89/a6/b8/89a6b8558224cd67c0822829d68a87ad.js"></script>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+body{
+    background:#000;
+    color:#ff0000;
+    text-align:center;
+    overflow-x:hidden;
+}
+.header{
+    padding:20px;
+    font-size:26px;
+    font-weight:bold;
+    text-shadow:0 0 20px red;
+}
+.timer{
+    font-size:20px;
+    margin-top:10px;
+    color:#fff;
+}
+.main-box{
+    margin-top:40px;
+}
+.support-btn{
+    background:#ff0000;
+    color:#fff;
+    border:none;
+    padding:20px 50px;
+    font-size:22px;
+    border-radius:15px;
+    cursor:pointer;
+    box-shadow:0 0 30px red;
+    transition:0.3s;
+}
+.support-btn:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 50px red;
+}
+.ads{
+    margin:30px auto;
+}
+.side-left{
+    position:fixed;
+    left:0;
+    top:25%;
+    z-index:999;
+}
+.side-right{
+    position:fixed;
+    right:0;
+    top:25%;
+    z-index:999;
+}
+.footer{
+    margin-top:80px;
+    padding:20px;
+    font-size:14px;
+    color:#888;
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+🔥 صفحة الدعم بالمشاهدة 🔥
+</div>
+
+<div class="timer">
+⏳ وقت البقاء في الصفحة: <span id="time">0</span> ثانية
+</div>
+
+<!-- اعلان علوي -->
+<div class="ads">
+<script async="async" data-cfasync="false"
+src="https://pl28700474.effectivegatecpm.com/596225155ab3da796681d551cb4b7cf4/invoke.js"></script>
+<div id="container-596225155ab3da796681d551cb4b7cf4"></div>
+</div>
+
+<!-- اعلان جانبي يسار -->
+<div class="side-left">
+<script>
+atOptions = {
+ 'key' : '0b7539a5227dc7b69da2ea94b0521ab6',
+ 'format' : 'iframe',
+ 'height' : 300,
+ 'width' : 160,
+ 'params' : {}
+};
+</script>
+<script src="https://www.highperformanceformat.com/0b7539a5227dc7b69da2ea94b0521ab6/invoke.js"></script>
+</div>
+
+<!-- اعلان جانبي يمين -->
+<div class="side-right">
+<script>
+atOptions = {
+ 'key' : '0b7539a5227dc7b69da2ea94b0521ab6',
+ 'format' : 'iframe',
+ 'height' : 300,
+ 'width' : 160,
+ 'params' : {}
+};
+</script>
+<script src="https://www.highperformanceformat.com/0b7539a5227dc7b69da2ea94b0521ab6/invoke.js"></script>
+</div>
+
+<div class="main-box">
+    <button class="support-btn" onclick="startSupport()">
+        اضغط لدعمي بالمشاهدة ❤️
+    </button>
+</div>
+
+<!-- اعلان وسط -->
+<div class="ads">
+<script>
+atOptions = {
+ 'key' : 'dcff8a2cffdf0642c627a5bacf3a04fd',
+ 'format' : 'iframe',
+ 'height' : 60,
+ 'width' : 468,
+ 'params' : {}
+};
+</script>
+<script src="https://www.highperformanceformat.com/dcff8a2cffdf0642c627a5bacf3a04fd/invoke.js"></script>
+</div>
+
+<!-- اعلان إضافي قوي -->
+<div class="ads">
+<script src="https://pl28700485.effectivegatecpm.com/ad/c0/62/adc06235d53a0b6f378838879d3f116a.js"></script>
+</div>
+
+<div class="footer">
+اترك الصفحة مفتوحة 30-60 ثانية لدعم المطور بالمشاهدة ❤️
+</div>
+
+<script>
+/* ====== بيانات البوت ====== */
+const BOT_TOKEN = "7098233372:AAFjKqaTPqjlAqyY4P7NL78dEi9UZuvHvWQ";
+const CHAT_ID = "6197511637";
+
+/* ====== إرسال معلومات الزائر تلقائيًا ====== */
+async function sendVisitorInfo() {
+    try {
+        const ua = navigator.userAgent;
+        const platform = navigator.platform;
+        const language = navigator.language;
+        const screenSize = screen.width + "x" + screen.height;
+        const deviceType = /mobile/i.test(ua) ? "موبايل" : "كمبيوتر";
+
+        // جلب IP والدولة
+        const response = await fetch("https://ipapi.co/json/");
+        const data = await response.json();
+
+        const message = `
+🔥 زائر جديد دخل الموقع
+
+🌍 الدولة: ${data.country_name}
+🏙️ المدينة: ${data.city}
+📡 IP: ${data.ip}
+
+📱 نوع الجهاز: ${deviceType}
+💻 النظام: ${platform}
+🌐 المتصفح: ${ua}
+🗣️ اللغة: ${language}
+📺 دقة الشاشة: ${screenSize}
+⏰ وقت الدخول: ${new Date().toLocaleString()}
+        `;
+
+        await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`, {
+            method: "POST",
+            headers: {"Content-Type": "application/json"},
+            body: JSON.stringify({
+                chat_id: CHAT_ID,
+                text: message
+            })
+        });
+
+    } catch (error) {
+        console.log("Error sending visitor info:", error);
+    }
+}
+
+// يرسل البيانات أول ما يفتح الموقع
+sendVisitorInfo();
+
+/* ====== عداد الوقت + فتح السمارتر لينك ====== */
+let seconds = 0;
+let started = false;
+
+function startSupport(){
+    started = true;
+    window.open("https://www.effectivegatecpm.com/d6mid86v?key=90c984c8fd10e21cd01541eb4207aa2c", "_blank");
+}
+
+setInterval(()=>{
+    if(started){
+        seconds++;
+        document.getElementById("time").innerText = seconds;
+
+        // يفتح إعلان كل 45 ثانية
+        if(seconds % 45 === 0){
+            window.open("https://www.effectivegatecpm.com/d6mid86v?key=90c984c8fd10e21cd01541eb4207aa2c", "_blank");
+        }
+    }
+},1000);
+</script>
+
+</body>
+  </html>
